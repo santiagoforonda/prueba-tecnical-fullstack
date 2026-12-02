@@ -1,1 +1,11 @@
+com\santyman\dto\ProductResponse.class
+com\santyman\config\OpenApiConfig.class
+com\santyman\exception\ResourceNotFoundException.class
+com\santyman\service\impl\ProductServiceImpl.class
+com\santyman\dto\ProductRequest.class
+com\santyman\exception\GlobalExceptionHandler.class
 com\santyman\InventoryApiApplication.class
+com\santyman\exception\ApiError.class
+com\santyman\entity\Product.class
+com\santyman\service\IProductService.class
+com\santyman\repository\IProductRepository.class

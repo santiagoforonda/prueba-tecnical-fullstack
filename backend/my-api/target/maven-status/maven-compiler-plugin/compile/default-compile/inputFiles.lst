@@ -1,1 +1,11 @@
+C:\Users\santyman\Desktop\fullstack\prueba tecnica 01\backend\my-api\src\main\java\com\santyman\config\OpenApiConfig.java
+C:\Users\santyman\Desktop\fullstack\prueba tecnica 01\backend\my-api\src\main\java\com\santyman\dto\ProductRequest.java
+C:\Users\santyman\Desktop\fullstack\prueba tecnica 01\backend\my-api\src\main\java\com\santyman\dto\ProductResponse.java
+C:\Users\santyman\Desktop\fullstack\prueba tecnica 01\backend\my-api\src\main\java\com\santyman\entity\Product.java
+C:\Users\santyman\Desktop\fullstack\prueba tecnica 01\backend\my-api\src\main\java\com\santyman\exception\ApiError.java
+C:\Users\santyman\Desktop\fullstack\prueba tecnica 01\backend\my-api\src\main\java\com\santyman\exception\GlobalExceptionHandler.java
+C:\Users\santyman\Desktop\fullstack\prueba tecnica 01\backend\my-api\src\main\java\com\santyman\exception\ResourceNotFoundException.java
 C:\Users\santyman\Desktop\fullstack\prueba tecnica 01\backend\my-api\src\main\java\com\santyman\InventoryApiApplication.java
+C:\Users\santyman\Desktop\fullstack\prueba tecnica 01\backend\my-api\src\main\java\com\santyman\repository\IProductRepository.java
+C:\Users\santyman\Desktop\fullstack\prueba tecnica 01\backend\my-api\src\main\java\com\santyman\service\impl\ProductServiceImpl.java
+C:\Users\santyman\Desktop\fullstack\prueba tecnica 01\backend\my-api\src\main\java\com\santyman\service\IProductService.java

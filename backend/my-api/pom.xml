@@ -14,10 +14,10 @@
     </parent>
 
     <groupId>com.santyman.app</groupId>
-    <artifactId>my-api</artifactId>
-    <version>1.0.0</version>
+    <artifactId>inventory-api</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
 
-    <name>my-api</name>
+    <name>inventory-api</name>
     <description>Inventory REST API</description>
 
     <properties>
