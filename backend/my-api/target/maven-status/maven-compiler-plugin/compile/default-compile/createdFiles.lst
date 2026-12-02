@@ -9,3 +9,4 @@ com\santyman\exception\ApiError.class
 com\santyman\entity\Product.class
 com\santyman\service\IProductService.class
 com\santyman\repository\IProductRepository.class
+com\santyman\controller\ProductController.class
